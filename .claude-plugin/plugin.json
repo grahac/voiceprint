@@ -1,0 +1,5 @@
+{
+  "name": "voiceprint",
+  "description": "Turn your own writing into an installable Claude skill for email, LinkedIn, or longform drafts.",
+  "author": {"name": "Charlie Graham"}
+}

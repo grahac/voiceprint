@@ -1,0 +1,33 @@
+# Voiceprint
+
+Turn your own writing into a Claude skill that helps future drafts sound like you. Build a separate voiceprint for email, LinkedIn, or longform writing.
+
+## Install
+
+```text
+/plugin marketplace add grahac/claude_skills
+/plugin install voiceprint@grahac-claude-plugins
+/voiceprint:voiceprint
+```
+
+You can also copy [`skills/voiceprint/`](skills/voiceprint/) into `~/.claude/skills/` and invoke `/voiceprint`. For an uploadable bundle, run `bash script/package-skills.sh voiceprint` in this checkout to build `dist/voiceprint.skill`.
+
+## How it works
+
+1. Choose a medium and provide examples you wrote. Voiceprint can work from sent email, a LinkedIn export, or longform URLs. Email access depends on the connectors you have enabled.
+2. Review the style profile and sample rewrites. The profile captures patterns like phrasing, structure, and sentence rhythm, with excerpts for reference.
+3. Save the approved profile as an installable skill. Rerun Voiceprint in refine mode to update it as your writing changes.
+
+The generated skill can contain verbatim excerpts. Keep it private if those excerpts came from private correspondence.
+
+## Example
+
+Here is an illustrative email rewrite using a fictional profile that leads with the decision and gives one concrete reason.
+
+**Before:** “I wanted to reach out regarding our proposed timeline. Please let me know if there are any concerns about moving the meeting.”
+
+**After:** “Can we move this to Thursday? The numbers land Wednesday, and I’d rather review them together.”
+
+**From the generated profile:** “Open with the ask. Give the practical reason in one sentence. Use contractions where you’d use them aloud.”
+
+Voiceprint is part of [Charlie Graham’s skills collection](https://github.com/grahac/claude_skills). MIT licensed.
