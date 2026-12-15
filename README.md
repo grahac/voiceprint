@@ -1,6 +1,8 @@
 # Voiceprint
 
-Turn your own writing into a Claude skill that helps future drafts sound like you. Build a separate voiceprint for email, LinkedIn, or longform writing.
+Voiceprint’s Create mode looks at your past writing, whether that’s sent emails, LinkedIn posts, or longer pieces like articles and newsletters. It finds your writing fingerprint in the words you choose, the rhythm of your sentences, and the way you get a point across.
+
+Once you’ve reviewed it, Voiceprint saves that fingerprint as a reusable Claude skill, so Claude can draft new writing in your voice. You can create a separate voiceprint for each kind of writing.
 
 ## Install
 
@@ -31,5 +33,9 @@ Here is an illustrative email rewrite using a fictional profile that leads with 
 **After:** “Can we move this to Thursday? The numbers land Wednesday, and I’d rather review them together.”
 
 **From the generated profile:** “Open with the ask. Give the practical reason in one sentence. Use contractions where you’d use them aloud.”
+
+## Feedback
+
+If you try Voiceprint, I’d love to hear what sounds like you and where the drafts still feel off. [Share feedback on GitHub](https://github.com/grahac/voiceprint/issues).
 
 Voiceprint is part of [Charlie Graham’s skills collection](https://github.com/grahac/claude_skills). MIT licensed.
