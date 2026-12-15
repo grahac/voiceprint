@@ -4,6 +4,8 @@ Turn your own writing into a Claude skill that helps future drafts sound like yo
 
 ## Install
 
+[Download voiceprint.skill](https://github.com/grahac/voiceprint/releases/download/v1.0.0/voiceprint.skill) to upload it as a custom skill.
+
 ```text
 /plugin marketplace add grahac/claude_skills
 /plugin install voiceprint@grahac-claude-plugins
