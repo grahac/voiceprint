@@ -16,6 +16,14 @@ Once you’ve reviewed it, Voiceprint saves that fingerprint as a reusable Claud
 
 You can also copy [`skills/voiceprint/`](skills/voiceprint/) into `~/.claude/skills/` and invoke `/voiceprint`. For an uploadable bundle, run `bash script/package-skills.sh voiceprint` in this checkout to build `dist/voiceprint.skill`.
 
+## Create your voiceprint
+
+After installing Voiceprint, say one of these to Claude.
+
+- “create my email voice print”
+- “create my LinkedIn voice print”
+- “create my content voice print”
+
 ## How it works
 
 1. Choose a medium and provide examples you wrote. Voiceprint can work from sent email, a LinkedIn export, or longform URLs. Email access depends on the connectors you have enabled.
